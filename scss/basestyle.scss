@@ -1,0 +1,71 @@
+@charset "utf-8";
+@import 'page_sass/footer';
+@import 'sass_base/mixin';
+@import 'sass_base/animate';
+@import 'sass_base/icon_arrow';
+//基本設定
+body {
+    font-family: 'Noto Sans Japanese',Avenir , "Open Sans" , "Helvetica Neue" , Helvetica , Arial ,
+        Verdana , Roboto , "游ゴシック" , "Yu Gothic" , "游ゴシック体" , "YuGothic" , 
+        "ヒラギノ角ゴ Pro W3" , "Hiragino Kaku Gothic Pro" , "Meiryo UI" , "メイリオ" , 
+        Meiryo , "ＭＳ Ｐゴシック" , "MS PGothic" , sans-serif;
+}
+#mintyou {
+    font-family:"sans-serif","Sawarabi Mincho","Roboto Slab" , Garamond , "Times New Roman" , "游明朝" , 
+        "Yu Mincho" , "游明朝体" , "YuMincho" , "ヒラギノ明朝 Pro W3" , 
+        "Hiragino Mincho Pro" , "HiraMinProN-W3" , "HGS明朝E" , "ＭＳ Ｐ明朝" , "MS PMincho" , serif;
+}
+.sp_only {
+    @include sp_only();
+}
+.pc_only {
+    @include pc_only();
+}
+//パンくず
+#pankuzu {
+    margin: 1% 0 3% 0;
+    @include rs_font_size(11px,1.1458333333333333vw,2.5vw);
+    a {
+        color: #0071BC;
+    }
+}
+.main_thumbs {
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+//各ページ読み込み
+//■indexページ部分
+@import 'page_sass/index';
+
+//■会社概要
+@import 'page_sass/company';
+
+//■アクセスページ
+@import 'page_sass/access';
+
+//■プロダクツページ
+@import 'page_sass/products';
+
+//■社員の声のページ
+@import 'page_sass/voice';
+
+//■個人情報保護方針のページ
+@import 'page_sass/privacy_policy';
+
+//■フォームのページ（エントリー・お問い合せ）
+@import 'page_sass/form';
+
+//■フォームのページ（送信完了）
+@import 'page_sass/thanks';
+
+//■新着情報
+@import 'page_sass/news';
+
+//■採用情報
+@import 'page_sass/recruit';
+
+//■ページ名
+@import 'page_sass/page_name';

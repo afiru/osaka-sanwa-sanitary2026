@@ -1,0 +1,267 @@
+@charset "utf-8";
+@import 'sass_base/base';
+@import 'page_sass/header';
+@import 'sass_base/mixin';
+@import 'sass_base/animate';
+@import 'sass_base/icon_arrow';
+
+.sp_only {
+    @include sp_only();
+}
+.pc_only {
+    @include pc_only();
+}
+//ファーストビュー（主にヘッダー部分）の記載
+.main_site_wapper {
+    @include wapper_setting();
+}
+//PCのheader
+.pc_header {
+    @include outer-container(100%);
+    padding:2% 0;
+    .log_area {
+        width:34.46364583333333%;
+        float: left;
+        margin: 0 3% 0 0;
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    }
+    h1 {
+        @include rs_font_size(11px,1.1458333333333333vw,1.71875vw);
+        line-height: 150%;
+        width:34.46364583333333%;
+        float: left;
+    }
+    #header-nav {
+        float: right;
+        ul {
+            @include outer-container(100%);
+            li {
+                float: left;
+                &:last-child {
+                    float: right;
+                }
+            }
+        }
+    }
+}
+
+//spheader
+.sp_header {
+    h1 {
+        text-align: center;
+        @include rs_font_size(12px,1.25vw,3.28125vw);
+    }
+    .header_wapper {
+        margin: 2% 0;
+        @include outer-container(100%);        
+        .main_contents_navi {
+            width:81.04493014167409%;
+            float: left;
+            margin: 3% 0 0 0;
+            img {
+                width: 100%;
+                height: auto;
+            }
+        }
+        #botton_sp {
+            width:13.736428837571879%;
+            float: right;
+            img {
+                width: 100%;
+                height: auto;
+            }
+            #open_sp.on img#on {
+                display: none;
+            }
+            #open_sp.on img#off {
+                display: block;
+            }
+            #open_sp.off img#on {
+                display: block;
+            }
+            #open_sp.off img#off {
+                display: none;
+            }
+        }
+    }
+    #sp_main_menu {
+        display: none;
+        width: 85.5%;
+        position: absolute;
+        top: 6.5%;
+        left: 0;
+        z-index:999999999999999999999999999999999999999;
+        h2 {
+            @include rs_font_size(12px,1.25vw,3.75vw);
+            padding: 3%;
+            font-weight: bold;
+            background: #0066CB;
+            color: #FFF;
+        }
+        ul {
+            li {
+                border-bottom: 1px solid #CCCCCC;
+                @include rs_font_size(12px,1.25vw,3.75vw);
+                padding: 3%;
+                background: #FFF;
+                color: #4D4D4D;
+                a {
+                    color: #4D4D4D;
+                    text-decoration: none;
+                }
+                .icon_arrow {
+                    @include arrow_type24_right(#FFF,#4D4D4D);                        
+                    width: 100%;
+                    display: block;
+                }
+                &:hover {
+                    background: #AEE2FF;
+                    color: #FFF;
+                    a {
+                        color: #FFF;
+                        .icon_arrow {
+                            @include arrow_type24_right(#FFF,#0066CB); 
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+//indexの部分
+.main_index_contener {
+    @include outer-container(100%);
+    .main_contenrs {
+        width:77.08333333333333%;
+        float: left;
+        @include media($sp) {
+            width: 100%;
+        }
+    }
+    .sidebar_contents {
+        width:18.75%;
+        float: right;
+        @include media($sp) {
+            width: 100%;
+        }
+    }
+}
+
+//indexの設定
+#index_main_contents_slaider {
+    margin: 0 0 3% 0;
+}
+
+.news {
+    h2 {
+        margin:3% 0 2% 0;
+        img {
+            width: 100%;
+            height: auto;
+        }
+    }
+    .topics_wapper {
+        ul {
+            margin: 2%;
+            li {
+                margin: 1.5% 0;
+                @include media($sp) {
+                    margin: 4.5% 0;
+                }
+                @include rs_font_size(12px,1.25vw,3.4375vw);
+                span.date {
+                    margin: 0 2% 0 0;
+                    .new {
+                        background: #FF0000;
+                        color: #FFF;
+                        padding:0.25% 1.5%;
+                        margin: 0 1% 0 0;
+                    }
+                    @include media($sp) {
+                        display: block;
+                        margin: 0 0 1% 0;
+                    }
+                }
+            }
+        }
+    }
+    #index_news_list_link {
+        margin: 2% 0 0 0;
+        text-align: right;
+        a {
+            color: #000000;
+            @include rs_font_size(12px,1.25vw,4.375vw);
+            font-weight: bold;
+        }
+    }
+}
+//サイドバー部分
+.sidebar_contents {
+    .main_pc_nav {
+        h2 {
+            color: #FFFFFF;
+            @include rs_font_size(14px,1.4583333333333333vw,2.1875vw);
+            padding: 7%;
+            font-weight: bold;
+            background: #0066CB;
+        }
+        #pc_sidemenu {
+            ul {
+                li {
+                    border-bottom: 1px solid #CCCCCC;
+                    @include rs_font_size(12px,1.25vw,1.875vw);
+                    padding: 7%;
+                    background: #FFF;
+                    color: #4D4D4D;
+                    a {
+                        color: #4D4D4D;
+                        text-decoration: none;
+                    }
+                    .icon_arrow {
+                        @include arrow_type24_right(#FFF,#4D4D4D);                        
+                        width: 100%;
+                        display: block;
+                    }
+                    &:hover {
+                        background: #AEE2FF;
+                        color: #4D4D4D;
+                        a {
+                            color: #4D4D4D;
+                            .icon_arrow {
+                                @include arrow_type24_right(#FFF,#0066CB); 
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .bunner_menu_list {
+        margin: 5% 0 0 0;
+        li {
+            margin: 0 0 8% 0;
+            @include media($sp) {
+                width: 48%;
+                float: left;
+                &:nth-child(2n) {
+                    float: right;
+                }
+            }
+            a:hover {
+                opacity: 0.6;
+                -webkit-transition: all .3s;
+                transition: all .3s;
+            }
+            img {
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+        }
+    }
+}

@@ -1,0 +1,30 @@
+@charset "utf-8";
+@import '../sass_base/mixin';
+@import '../sass_base/animate';
+@import '../sass_base/icon_arrow';
+
+
+.thanks_pref_box{
+    border: 4px solid #0066CB;
+    h3{
+        background-color: #0066CB;
+        color: #FFF;
+        @include rs_font_size(22px,2.2448979591836733vw,3.4375vw);
+        line-height: 150%;
+        padding: 2% 0 0 2%;
+    }
+    h3+h3{
+        padding: 0 0 2% 2%;
+    }
+    p{
+        padding: 2% 2%;
+        @include rs_font_size(12px,1.25vw,2.1875vw);
+    }
+    .links{
+        a{
+            width: 51.351351351351354%;
+            display: block;
+            margin: 4% auto 2% auto;
+        }
+    }
+}

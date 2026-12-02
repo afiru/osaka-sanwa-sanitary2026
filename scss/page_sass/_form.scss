@@ -1,0 +1,254 @@
+@charset "utf-8";
+@import '../sass_base/mixin';
+@import '../sass_base/animate';
+@import '../sass_base/icon_arrow';
+
+//変更部分
+$thwidth: 38%;//thの横幅
+$tdwidth: 62%;//tdの横幅
+
+$thvertical-align: middle;
+$table_thwidth: 35%;
+$table_tdwidth: 65%;
+
+//氏名が別々の時や生年月日の時に調節する
+$title_tablewidth: 9%;
+$input_table:27%;
+
+.contact_wapper {
+    margin: 2% 0 0 0;
+    .form_step_thumbs {
+        margin:2% 0;
+        img{
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    }
+    .form_pref {
+        @include rs_font_size(12px,1.25vw,1.875vw);
+        margin:2% 0;
+    }
+    .form_tel_bunner {
+        padding: 2%;
+        background: #FFF;
+        margin:0 0 2% 0;
+        border: 1px solid #CCCCCC;
+        .table_box {
+            display: table;
+            width:74%;
+            margin: 0 auto;
+            @include media($tab) {
+                width:80%;
+            }
+            @include media($sp) {
+                display: block;
+            }
+            .title_wapper {
+                display: table-cell;
+                text-align: center;
+                vertical-align: middle;
+                @include media($sp) {
+                    display: block;
+                    width: 100%;
+                    margin: 0 0 1% 0;
+                    text-align: center;
+                }
+                .title {
+                    @include rs_font_size(20px,2.0833333333333335vw,3.125vw);
+                }
+            }
+            .link_wapper {
+                display: table-cell;
+                text-align: right;
+                vertical-align: middle;
+                font-weight: bold;
+                @include media($sp) {
+                    display: block;
+                    width: 100%;
+                    text-align: center;
+                }
+                a {
+                    @include rs_font_size(40px,4.166666666666667vw,4.6875vw);
+                    color: #CF0F31;
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+    
+}
+
+.contact_form table {
+    @include media($sp) {
+        display: block;
+        width: 100%;
+    }
+    th,td {
+        padding: 1% 1.7%;
+        @include rs_font_size(14px,1.4285714285714286vw,2.1875vw);
+    }
+    th {
+        width:$thwidth;
+        vertical-align: $thvertical-align;
+        background-color: #0066CB;
+        @include outer-container(100%);
+        border-bottom: 1px solid #FFF;
+        .title {
+            float: left;
+            color: #FFF;
+            @include rs_font_size(14px,1.4285714285714286vw,2.1875vw);
+            a{
+                color: #FFC800;
+            }
+        }
+        .hissu {
+            float: right;
+            background-color: #FFC800;
+            padding: 0.4% 3.6%;
+            @include media($sp) {
+                padding: 0.4% 1.6%;
+            }
+            @include rs_font_size(15px,1.530612244897959vw,2.34375vw);
+        }
+        @include media($sp) {
+            display: block;
+            width: 100%;
+        }
+    }
+    td {
+        width:$tdwidth;
+        background-color: #FFF;
+        border-bottom: 1px solid #CCC;
+        @include media($sp) {
+            display: block;
+            width: 100%;
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 1%;
+        }
+        input[type="email"] {
+            width: 100%;
+            padding: 1%;
+        }
+        select {
+            padding: 1%;
+        }
+        textarea {
+            width: 100%;
+            padding: 1%;
+        }
+        .mwform-tel-field {
+             input[type="text"] {
+                 width: 30%;
+             }
+        }
+        #tel {
+            width: 30%;
+        }
+        .table_box_name_kana {
+            display: table;
+            width:100%;
+            .title_table {
+                display: table-cell;
+                width: $title_tablewidth;
+                text-align: left;
+                padding: 1% 1% 1% 0;
+            }
+            .input_table {
+                display: table-cell;
+                width:$input_table;
+                text-align: center;
+                padding: 1% 1% 1% 0;
+            }
+        }
+        .table_address {
+            display: table;
+            width:100%;
+            .table_th {
+                display: table-cell;
+                width: $table_thwidth;
+                padding: 1% 0;
+            }
+            .table_td {
+                display: table-cell;
+                width: $table_tdwidth;
+                padding: 1% 0;
+                a{
+                    color: #007DFF;
+                    display: block;
+                    margin: 0 auto 0 8%;
+                }
+                ul {
+                    @include outer-container(100%);
+                    display: table;
+                    widht:100;
+                    li {
+                        width: 48%;
+                        float: left;
+                    }
+                }
+            }
+        }
+        
+    }
+}
+
+.contact_form .to_confirm {
+    margin: 4% auto;
+    width:51.351351351351354%;
+    input {
+            background:url(../img/contact/button_go_confirm_off.png) no-repeat;
+            background-size: 100% auto;
+            width:100%;
+            height:80px;
+            text-indent:-9999px;
+            overflow:hidden;
+            border:none;
+            cursor:pointer;
+            &:hover {
+                    background:url(../img/contact/button_go_confirm_on.png) no-repeat;
+                    background-size: 100% auto;
+            }
+    }
+}
+.contact_form .to_thanks ul {
+    @include outer-container(100%);
+    li {
+        width:34.16891891891892%; 
+        float: left;
+        button {
+            background:url(../img/contact/button_go_back_off.png) no-repeat;
+            background-size: 100% auto;
+            width:100%;
+            height:80px;
+            text-indent:-9999px;
+            overflow:hidden;
+            border:none;
+            cursor:pointer;
+            &:hover {
+                    background:url(../img/contact/button_go_back_on.png) no-repeat;
+                    background-size: 100% auto;
+            }
+        }
+        &:last-child {
+            width:51.351351351351354%;
+            float: right;
+            button {
+                background:url(../img/contact/button_go_thanks_off.png) no-repeat;
+                background-size: 100% auto;
+                width:100%;
+                height:80px;
+                text-indent:-9999px;
+                overflow:hidden;
+                border:none;
+                cursor:pointer;
+                &:hover {
+                        background:url(../img/contact/button_go_thanks_on.png) no-repeat;
+                        background-size: 100% auto;
+                }
+            }
+        }
+    }
+}

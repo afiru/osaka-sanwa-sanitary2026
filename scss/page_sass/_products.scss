@@ -1,0 +1,263 @@
+@charset "utf-8";
+@import '../sass_base/mixin';
+@import '../sass_base/animate';
+@import '../sass_base/icon_arrow';
+
+
+.products_cat_wapper {
+    h2{
+        margin: 2% auto 2% auto;
+        img{
+            width: 100%;
+        }
+    }
+    h3 {
+        border-bottom: 1px solid #0066CB;
+        padding: 0 0 2px 0;
+        margin:0 0 2% 0;
+        span {
+            padding: 1% 2%;
+            background: #0066CB;
+            color: #FFF;
+            @include rs_font_size(16px,1.6666666666666667vw,2.8125vw);
+            font-weight: bold;
+            display: block;
+        }
+    }
+    ul.products_loop_box {
+        @include outer-container(100%);
+        @include media($sp) {
+            width: 80%;
+            margin: 0 auto;
+        }
+        li { 
+            width: 48%;
+            background: #FFF;
+            padding: 2%;
+            margin-bottom: 2%;
+            position: relative;
+            float: left;
+            border: 1px solid #E6E6E6;
+            @include media($sp) {
+                float: none;
+                margin: 0 0 4% 0;
+                padding: 2% 2% 7% 2%;
+                width: 100%;
+            }
+            &:nth-child(2n) {
+                float: right;
+                @include media($sp) {
+                    float: none;
+                }
+            }
+            .more {
+                position: absolute;
+                bottom: 0;
+                right: 0;
+                img{
+                    display: block;
+                }
+            }
+            .thumbs {
+                a:hover {
+                    img {
+                        @include animation_pulse();
+                    }
+                    
+                }
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+            .contents {
+                @include rs_font_size(12px,1.25vw,2.1875vw);
+                line-height: 150%;
+            }
+        }
+        &+h3 {
+            margin:4% 0 2% 0;
+        }
+    }
+}
+.products_single_wapper{
+    h2{ 
+        margin: 3% 0 3% 0;
+        img {
+            width: 100%;
+            height: auto;
+        }
+    }
+    #product_main_box{
+         h3 {
+            border-bottom: 1px solid #0066CB;
+            padding: 0 0 2px 0;
+            margin: 0 0 2% 0;
+            span{
+                padding: 1% 2%;
+                background: #0066CB;
+                color: #FFF;
+                font-weight: bold;
+                display: block;
+            }
+        }
+    }
+}
+
+.products_single_wapper {
+    .contentsbox {
+        background: #FFF;
+        padding: 2%;
+        border: 1px solid #E6E6E6;
+        #contener {
+           margin: 1% 0 0 0;
+           @include rs_font_size(12px,1.25vw,2.1875vw);
+            table {
+                width: 100%;
+                margin:3% 0;
+                td,th {
+                    @include rs_font_size(12px,1.25vw,1.25vw);
+                    padding: 1%;
+                    border-bottom: 1px solid #FFF;
+                }
+                th {
+                    background: #0066CB;
+                    vertical-align: middle;
+                    color: #FFF;
+                    width:32.432432432432435%;
+                }
+                td {
+                    background: #FFF;
+                    line-height: 150%;
+                    color: #000;
+
+                    a {
+                        background: #FFC800;
+                        color: #000;
+                        text-decoration: none;
+                    }
+                }
+                @include media($sp) {
+                    width: 100%;
+                    td,th {
+                        display: block;
+                        width: 100%;
+                    }
+                }
+            }
+            h2 {
+                @include rs_font_size(20px,2.0833333333333335vw,4.4375vw);
+                line-height: 150%;
+                font-weight: bold;
+                margin: 0% 0 2% 0;
+            }
+            h3 {
+                @include rs_font_size(20px,2.0833333333333335vw,3.8375vw);
+                line-height: 150%;
+                font-weight: bold;
+                margin: 0% 0 0.5% 0;
+                color: #0066CB;
+                border-bottom: 1px dotted #CCC;
+            }
+            h4 {
+                @include rs_font_size(14px,1.4285714285714286vw,3.4375vw);
+                line-height: 150%;
+                font-weight: bold;
+                margin: 2% 0% 0.5% 0;
+                color: #0066CB;
+                border-bottom: 1px dotted #CCC;
+            }
+            h5 {
+                @include rs_font_size(12px,1.25vw,3.4375vw);
+                line-height: 150%;
+                font-weight: bold;
+                margin: 2.5% 0 0.5% 0;
+                font-weight: bold;
+            }
+            p {
+                @include rs_font_size(12px,1.25vw,2.1875vw);
+                line-height: 150%;
+                &+p {
+                    margin: 2% 0 0 0;
+                }
+                &+h2 {
+                    margin: 4% 0 0.5% 0;
+                }
+                &+h3 {
+                    margin: 3% 0 0.5% 0;
+                }
+                &+h4 {
+                    margin: 3% 0 0.5% 0;
+                }
+                &+h5 {
+                    margin: 2.25% 0 0.5% 0;
+                }
+            }
+            img {
+                max-width: 100%;
+                height: auto;
+                display: block;
+            }
+
+            .aligncenter {
+                margin: 1% auto;
+                display: block;
+            }
+            .size-full {
+                margin: 1% auto;
+                display: block;
+                max-width: 100%;
+                height: auto;
+            }
+            .alignleft {
+                margin: 0% 2% 2% 0% !important;
+                float: left !important;
+                display: block !important;
+                @include media($sp) {
+                    float: none;
+                    margin: 2% auto;
+                }
+            }
+            .alignright {
+                margin: 0% 0% 2% 2% !important;
+                float: right !important;
+                display: block !important;
+                @include media($sp) {
+                    float: none;
+                    margin: 2% auto;
+                }
+            }
+            .clear {
+                clear: both;
+
+            }
+        }
+        #slider2 li img {
+            width:100%;
+            height:auto;
+        }
+        .bx-wrapper {
+            margin: 0 0 1% 0;
+        }
+        #thumbs_box_slaider {
+           @include outer-container(100%);
+            a {
+                display:block;
+                width: 32.29999999%;
+                float: left;
+                margin: 0 1.5% 1% 0;
+               img {
+                   width: 100%;
+                   height: auto;
+                   display: block;
+               }
+               &:nth-child(3n) {
+                   margin:0;
+               }
+           }
+            a.active {
+               opacity: 0.6;
+            }
+        }
+    }
+}

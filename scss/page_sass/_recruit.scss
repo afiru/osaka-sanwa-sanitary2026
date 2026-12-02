@@ -1,0 +1,63 @@
+@charset "utf-8";
+@import '../sass_base/mixin';
+@import '../sass_base/animate';
+@import '../sass_base/icon_arrow';
+
+#main_page_contents {
+    h2 {
+        img {
+            width: 100%;
+            height: auto;
+        }
+    }
+}
+.recruit_box {
+    margin: 3% 0 8% 0;
+    table {
+        width: 100%;
+        td,th {
+            @include rs_font_size(12px,1.25vw,2.1875vw);
+            padding: 1%;
+            border-bottom: 1px solid #FFF;
+        }
+        th {
+            background: #0066CB;
+            vertical-align: middle;
+            color: #FFF;
+            width:32.432432432432435%;
+        }
+        td {
+            background: #FFF;
+            line-height: 150%;
+            color: #000;
+           
+            a {
+                background: #FFC800;
+                color: #000;
+                text-decoration: none;
+            }
+        }
+        @include media($sp) {
+            width: 100%;
+            td,th {
+                display: block;
+                width: 100%;
+            }
+        }
+    }
+    .entry_link_box_base {
+        width:35.67567567567568%; 
+        margin: 5% auto;
+        @include media($sp) {
+            width: 60%;
+        }
+        a {
+            @include rs_font_size(16px,1.6666666666666667vw,2.5vw);
+            font-weight: bold;
+            width: 100%;
+            padding: 2.5% 0 3.5% 0;
+            text-align: center;
+            @include buttontype02(#FFC800,#FFC800,1px,#000,#FFF,#FFC800,#FFC800); display:block;
+        }
+    }
+}

@@ -1,0 +1,49 @@
+@charset "utf-8";
+@import '../sass_base/mixin';
+@import '../sass_base/animate';
+@import '../sass_base/icon_arrow';
+
+.place-card-large {
+    display: none !important; 
+}
+.access{
+    h2 img{
+        width: 100%;
+    }
+    .ggmap{
+        margin: 2% auto 2% auto;
+        @include animation_fadeInUp();
+        iframe{
+            width: 100%;
+            max-height: 400px;
+        }
+    }
+    .address{
+        @include rs_font_size(16px,1.6326530612244898vw,2.5vw);
+    }
+    .how_to_way{
+        margin: 2% auto;
+        @include outer-container(100%);
+        .left{
+            float: left;
+            width: 50%;
+            border-left: 2px solid #0066CB;
+            padding: 0 0 0 1.4%; 
+        }
+        .right{
+            float: right;
+            width: 50%;
+            border-left: 2px solid #0066CB;
+            padding: 0 0 0 1.4%; 
+        }
+        h3{
+            color: #0066CB;
+            font-weight: bold;
+            margin: 0 auto 2% auto;
+            @include rs_font_size(16px,1.6326530612244898vw,2.5vw);
+        }
+        p{
+            @include rs_font_size(14px,1.4285714285714286vw,2.1875vw);
+        }
+    }
+}

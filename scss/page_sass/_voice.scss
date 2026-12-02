@@ -1,0 +1,151 @@
+@charset "utf-8";
+@import '../sass_base/mixin';
+@import '../sass_base/animate';
+@import '../sass_base/icon_arrow';
+
+
+#voice_main_box{
+    h4{
+        font-weight: bold;
+        padding: 0 0 0.6% 0;
+        margin: 0 auto 2% auto;
+        border-bottom: 1px solid #E6E6E6;
+        @include rs_font_size(16px,1.6326530612244898vw,2.5vw);
+    }
+    p{
+        @include rs_font_size(12px,1.25vw,2.1875vw);
+    }
+}
+#voice_contents_wapper{
+    background-color: #FFF;
+    border: 1px solid #E6E6E6;
+    padding: 2%;
+    width: 100%;
+    margin: 0 auto 6% auto;
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+#voice_contents_wapper .president_voice{   
+    @include outer-container(100%);
+    .right_contents{
+        float: right;
+        width:31.08108108108108%;
+        p{
+            @include rs_font_size(14px,1.4285714285714286vw,2.1875vw);
+        }
+        @include media($sp) {
+            width: 100%;
+            float: none;
+            margin: 0 0 2% 0;
+            img {
+                display: block;
+                margin: 0 auto;
+                &+p {
+                    text-align: center;
+                    margin: 1% 0 0 0;
+                }
+            }
+        }
+    }
+    .left_contents{
+        float: left;
+        width:58.37837837837838%;
+        @include media($sp) {
+            width: 100%;
+            float: none;
+            margin: 0 0 2% 0;
+            img {
+                display: block;
+                margin: 0 auto;
+                &+p {
+                    text-align: center;
+                    margin: 1% 0 0 0;
+                }
+            }
+        }
+    }
+}
+
+#voice_contents_wapper .eigyou_voice{
+    .first{
+        @include outer-container(100%);
+        .right_contents{
+            float: right;
+            width:31.08108108108108%;
+            @include media($sp) {
+                width: 100%;
+                float: none;
+                margin: 0 0 2% 0;
+                img {
+                    display: block;
+                    margin: 0 auto;
+                    &+p {
+                        text-align: center;
+                        margin: 1% 0 0 0;
+                    }
+                }
+            }
+        }
+        .left_contents{
+            float: left;
+            width:58.37837837837838%;
+            @include media($sp) {
+                width: 100%;
+                float: none;
+                margin: 0 0 2% 0;
+                img {
+                    display: block;
+                    margin: 0 auto;
+                    &+p {
+                        text-align: center;
+                        margin: 1% 0 0 0;
+                    }
+                }
+            }
+        }
+    }
+    .second{
+        @include outer-container(100%);
+        .right_contents_second{
+            float: left;
+            width: 31.08108108108108%;
+            p{
+                @include rs_font_size(14px,1.4285714285714286vw,2.1875vw);
+            }
+            @include media($sp) {
+                width: 100%;
+                float: none;
+                margin: 0 0 2% 0;
+                img {
+                    display: block;
+                    margin: 0 auto;
+                    &+p {
+                        text-align: center;
+                        margin: 1% 0 0 0;
+                    }
+                }
+            }
+        }
+        .left_contents_second{
+            float: right;
+            width: 58.37837837837838%;
+            @include media($sp) {
+                width: 100%;
+                float: none;
+                margin: 0 0 2% 0;
+                img {
+                    display: block;
+                    margin: 0 auto;
+                    &+p {
+                        text-align: center;
+                        margin: 1% 0 0 0;
+                    }
+                }
+            }
+        }
+    }
+}
+

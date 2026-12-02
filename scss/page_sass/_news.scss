@@ -1,0 +1,256 @@
+@charset "utf-8";
+@import '../sass_base/mixin';
+@import '../sass_base/animate';
+@import '../sass_base/icon_arrow';
+
+.news_cat_wapper {
+    h2{
+        img{
+            width: 100%;
+            height: auto;
+        }
+    }
+    ul {
+        margin: 2%;
+        li {
+            margin: 2.5% 0;
+            @include media($sp) {
+                margin: 4.5% 0;
+            }
+            @include rs_font_size(12px,1.25vw,3.4375vw);
+            span.date {
+                margin: 0 2% 0 0;
+                .new {
+                    background: #FF0000;
+                    color: #FFF;
+                    padding:0.25% 1.5%;
+                    margin: 0 1% 0 0;
+                }
+                @include media($sp) {
+                    display: block;
+                    margin: 0 0 1% 0;
+                }
+            }
+        }
+    }
+}
+
+.pager_loop {
+    margin: 4% auto 6% auto;
+    text-align: center;
+    span,a {
+        @include rs_font_size(12px,1.25vw,3.4375vw);
+        font-weight: bold;
+        padding: 0.5% 1%;
+        @include buttontype02(#FFF,#002C62,1px,#002C62,#002C62,#002C62,#FFF); 
+            margin: 0 1% 0 0;
+    }
+    .wp-pagenavi span.current {
+        background: #002C62;
+        color: #FFF;
+    }
+}
+
+.news_single_wapper {
+    #single_date {
+        @include rs_font_size(12px,1.25vw,3.4375vw);
+    }
+    h3#news_title {
+        border-bottom: 1px solid #0066CB;
+        padding: 0 0 2px 0;
+        margin:0 0 2% 0;
+        span {
+            padding: 1% 2%;
+            background: #0066CB;
+            color: #FFF;
+            display: block;
+            width: 100%;
+            @include rs_font_size(16px,1.6666666666666667vw,2.8125vw);
+            font-weight: bold;
+        }
+    }
+    #news_contents {
+        margin: 1% 0 2% 0;
+        padding: 2%;
+        background: #FFF;
+        @include rs_font_size(12px,1.25vw,2.1875vw);
+        p {
+            @include rs_font_size(12px,1.25vw,2.1875vw);
+        }
+        
+        table {
+            width: 100%;
+            margin:3% 0;
+            td,th {
+                @include rs_font_size(12px,1.25vw,2.5vw);
+                padding: 1%;
+                border-bottom: 1px solid #FFF;
+            }
+            th {
+                background: #0066CB;
+                vertical-align: middle;
+                color: #FFF;
+                width:32.432432432432435%;
+            }
+            td {
+                background: #FFF;
+                line-height: 150%;
+                color: #000;
+
+                a {
+                    background: #FFC800;
+                    color: #000;
+                    text-decoration: none;
+                }
+            }
+            @include media($sp) {
+                width: 100%;
+                td,th {
+                    display: block;
+                    width: 100%;
+                }
+            }
+        }
+        h2 {
+            @include rs_font_size(20px,2.0833333333333335vw,4.4375vw);
+            line-height: 150%;
+            font-weight: bold;
+            margin: 0% 0 2% 0;
+        }
+        h3 {
+            @include rs_font_size(20px,2.0833333333333335vw,3.8375vw);
+            line-height: 150%;
+            font-weight: bold;
+            margin: 0% 0 0.5% 0;
+            color: #0066CB;
+            border-bottom: 1px dotted #CCC;
+        }
+        h4 {
+            @include rs_font_size(14px,1.4285714285714286vw,3.4375vw);
+            line-height: 150%;
+            font-weight: bold;
+            margin: 2% 0% 0.5% 0;
+            color: #0066CB;
+            border-bottom: 1px dotted #CCC;
+        }
+        h5 {
+            @include rs_font_size(12px,1.25vw,3.4375vw);
+            line-height: 150%;
+            font-weight: bold;
+            margin: 2.5% 0 0.5% 0;
+            font-weight: bold;
+        }
+        p {
+            @include rs_font_size(12px,1.25vw,2.1875vw);
+            line-height: 150%;
+            &+p {
+                margin: 2% 0 0 0;
+            }
+            &+h2 {
+                margin: 4% 0 0.5% 0;
+            }
+            &+h3 {
+                margin: 3% 0 0.5% 0;
+            }
+            &+h4 {
+                margin: 3% 0 0.5% 0;
+            }
+            &+h5 {
+                margin: 2.25% 0 0.5% 0;
+            }
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .aligncenter {
+            margin: 1% auto;
+            display: block;
+        }
+        .size-full {
+            margin: 1% auto;
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+        .alignleft {
+            margin: 0% 2% 2% 0% !important;
+            float: left !important;
+            display: block !important;
+            @include media($sp) {
+                float: none;
+                margin: 2% auto;
+            }
+        }
+        .alignright {
+            margin: 0% 0% 2% 2% !important;
+            float: right !important;
+            display: block !important;
+            @include media($sp) {
+                float: none;
+                margin: 2% auto;
+            }
+        }
+        .clear {
+            clear: both;
+            
+        }
+    }
+}
+
+.pager_single_news {
+    margin: 7% auto;
+    position: relative;
+    #pagenavi {
+        width: 50%;
+        margin: 0 auto;
+        @include outer-container(100%);
+        @include media($sp) {
+            width: 80%;
+        }
+        li {
+            width: 48.5%;
+            float: left;
+            &:last-child {
+                float: right;
+            }
+            a {
+                @include rs_font_size(16px,1.6666666666666667vw,2.5vw);
+                @include buttontype02(#005DAC,#005DAC,1px,#FFF,#FFF,#005DAC,#005DAC); display:block;
+                font-weight: bold;
+                box-shadow:1px 3px 12px -5px #ababab;
+                -moz-box-shadow:1px 3px 12px -5px #ababab;
+                -webkit-box-shadow:1px 3px 12px -5px #ababab;
+            }
+        }
+    }
+    #go_archives {
+        position: absolute;
+        width: 19%;
+        left: 0;
+        top: 0;
+        @include media($sp) {
+            position: relative;
+            width: 45%;
+            margin: 2% auto;
+        }
+        a {
+            @include buttontype02(#FFF,#005DAC,1px,#005DAC,#005DAC,#005DAC,#FFF); display:block;
+            @include rs_font_size(16px,1.6666666666666667vw,2.5vw);
+            font-weight: bold;
+            width:100%;
+            span.icon {
+                width: 80%;
+                @include arrow_type24_right(#FFF,#005DAC);display: block;
+            }
+            &:hover {
+                span.icon {
+                    width: 80%;
+                    @include arrow_type24_right(#005DAC,#FFF);display: block;
+                }
+            }
+        }
+    }
+}
