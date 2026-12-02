@@ -1,2 +1,20 @@
-/nbproject/private/
-/js/html初期設定/nbproject/private/
+# Uploads / Plugins
+/uploads/
+/plugins/
+
+# Backup
+/aiowps_backups/
+/wpvividbackups/
+/wpvivid_staging/
+
+# Cache / Temporary
+/cache/
+/upgrade/
+/ewww/
+/siteguard/
+
+# OS
+.DS_Store
+Thumbs.db
+
+**/nbproject/
