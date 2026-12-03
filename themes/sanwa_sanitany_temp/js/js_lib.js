@@ -67,7 +67,7 @@ if(_ua.Mobile){//繧ｹ繝槭�譎�
 }
 
 $(function(){
-    $("a[href^=#]").click(function(){
+    $('a[href^="#"]').click(function(){
         var speed = 500;
         var href= $(this).attr("href");
         var target = $(href == "#" || href == "" ? 'html' : href);

@@ -8,9 +8,9 @@
 <?php get_header(); ?>
 <script>
     //ベースデータの記入
-    home_url = "http://sanwa-sanitary.sunplads-staging2.com/";
+    home_url = <?php echo wp_json_encode( home_url( '/' ) ); ?>;
     //jsonのベースとなるURL
-    bace_json_url = home_url + "wp-json/wp/v2/";
+    bace_json_url = <?php echo wp_json_encode( rest_url( 'wp/v2/' ) ); ?>;
 
     //画像がない場合に出力する画像のURLを記入
     var no_img_pass = "img/no_img.png";
@@ -117,16 +117,6 @@
 
 
     //パンくず取得
-    var pankuzu = (function() {
-        /*
-            <?php if (function_exists('bcn_display')) {
-                bcn_display();
-            } ?>
-            */
-    }).toString().match(/[^]*\/\*([^]*)\*\/\}$/)[1].replace(/\n|\r/g, "");
-
-    $("#pankuzu").append(pankuzu).hide().fadeIn(600);
-
     //カテゴリーデータの取得
     //https://sanwa-sanitani-afiru.c9users.io/wp-json/wp/v2/categories/?slug=products
     get_category_url = bace_json_url + "categories/?slug=" + base_category_slug;

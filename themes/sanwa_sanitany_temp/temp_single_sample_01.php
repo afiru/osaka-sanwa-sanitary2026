@@ -7,9 +7,9 @@
 ?><?php get_header(); ?>
 <script>
     //ベースデータの記入
-    home_url = "http://sanwa-sanitary.sunplads-staging2.com/";
+    home_url = <?php echo wp_json_encode( home_url( '/' ) ); ?>;
     //jsonのベースとなるURL
-    bace_json_url = home_url + "wp-json/wp/v2/";
+    bace_json_url = <?php echo wp_json_encode( rest_url( 'wp/v2/' ) ); ?>;
 
     //画像がない場合に出力する画像のURLを記入
     var no_img_pass = "img/no_img.png";

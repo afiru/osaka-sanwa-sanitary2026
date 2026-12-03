@@ -14,15 +14,15 @@
         <section id="main_page_contents">
             <?php if (have_posts()) while (have_posts()) : the_post(); ?>
                 <?php the_content(); ?>
-            <?php endwhile; // end of the loop.
+            <?php endwhile; // end of the loop. 
             ?>
         </section>
     </div>
     <?php get_sidebar(); ?>
 </main>
 <script async>
-    home_url = "http://sanwa-sanitary.sunplads-staging2.com/";
-    bace_json_url = home_url + "wp-json/wp/v2/";
+    home_url = <?php echo wp_json_encode( home_url( '/' ) ); ?>;
+    bace_json_url = <?php echo wp_json_encode( rest_url( 'wp/v2/' ) ); ?>;
     var pankuzu = (function() {
         /*
             <?php if (function_exists('bcn_display')) {

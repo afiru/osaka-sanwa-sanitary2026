@@ -13,7 +13,7 @@
     <address id="custom_address_pref"></address>
 </div>
 <?php wp_footer(); ?>
-<link href="//fonts.googleapis.com/earlyaccess/notosansjapanese.css" id="gwebfont" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&amp;display=swap" id="gwebfont" />
 <link href="//fonts.googleapis.com/earlyaccess/sawarabimincho.css" id="mwebfont" />
 <link href="<?php echo get_bloginfo('template_url'); ?>/css/basestyle.css" id="main_css" />
 <link href="/wp-content/themes/sanwa_sanitany_temp/css/jquery.bxslider.min.css" id="bxslider" />

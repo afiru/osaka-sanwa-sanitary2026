@@ -1,9 +1,9 @@
 <?php get_header(); ?>
 <script async>
     //ベースデータの記入
-    home_url = "http://sanwa-sanitary.sunplads-staging2.com/";
+    home_url = <?php echo wp_json_encode( home_url( '/' ) ); ?>;
     //jsonのベースとなるURL
-    bace_json_url = home_url + "wp-json/wp/v2/";
+    bace_json_url = <?php echo wp_json_encode( rest_url( 'wp/v2/' ) ); ?>;
 
     //画像がない場合に出力する画像のURLを記入
     var no_img_pass = "img/no_img.png";
@@ -129,13 +129,14 @@
         return storings;
     }
 
-    var pankuzu = (function() {
-        /*
-            <?php if (function_exists('bcn_display')) {
-                bcn_display();
-            } ?>
-            */
-    }).toString().match(/[^]*\/\*([^]*)\*\/\}$/)[1].replace(/\n|\r/g, "");
+    <?php
+    ob_start();
+    if (function_exists('bcn_display')) {
+        bcn_display();
+    }
+    $pankuzu = ob_get_clean();
+    ?>
+    var pankuzu = <?php echo wp_json_encode( $pankuzu ); ?>;
     get_page_url = bace_json_url + "pages/" + <?php echo get_the_ID(); ?> + "/?_embed";
     $.getJSON(get_page_url, function(index_list) {
         cheackslug = '#nav_cheack_' + index_list.slug;

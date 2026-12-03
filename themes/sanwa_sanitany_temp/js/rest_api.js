@@ -1,5 +1,4 @@
-home_url = "http://sanwa-sanitary.sunplads-staging2.com/";
-bace_json_url = home_url + "wp-json/wp/v2/";
+bace_json_url = window.bace_json_url;
 
 //画像がない場合に出力する画像のURLを記入
 var no_img_pass = "img/no_img.png";

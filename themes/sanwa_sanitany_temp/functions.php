@@ -54,15 +54,7 @@ else {
     add_action('init', 'new_deregister_script');
 }
 
-//レンダリングをブロックするのを止めましょう。
-if (!(is_admin() )) {
-function add_defer_to_enqueue_script( $url ) {
-    if ( FALSE === strpos( $url, '.js' ) ) return $url;
-    if ( strpos( $url, 'jquery.min.js' ) ) return $url;
-    return "$url' defer charset='UTF-8";
-}
-add_filter( 'clean_url', 'add_defer_to_enqueue_script', 11, 1 );
-}
+// JavaScript URL は clean_url で加工しない。
 
 remove_action('wp_head','rest_output_link_wp_head');
 remove_action('wp_head','wp_oembed_add_discovery_links');
