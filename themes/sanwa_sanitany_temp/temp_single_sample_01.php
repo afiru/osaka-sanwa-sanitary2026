@@ -135,13 +135,6 @@
         $("#go_archives").append('<a href="' + page_top_date[0].link + '">一覧へ戻る</a>');
     });
 
-    get_post_url = bace_json_url + "posts/" + <?php echo get_the_ID(); ?> + "/?_embed";
-    $.getJSON(get_post_url, function(post_data) {
-        post_date = post_data.date.substr(0, 4) + '.' + post_data.date.substr(5, 2) + '.' + post_data.date.substr(8, 2);
-        $("#single_date").append('' + post_date + ' UP').hide().fadeIn(200);
-        $("#news_title").append('<span class="title">' + post_data.title.rendered + '</span>').hide().fadeIn(200);
-        $("#news_contents").append('<span class="title">' + post_data.content.rendered + '</span>').hide().fadeIn(200);
-    });
 </script>
 
 <main class="main_index_contener" id="main_contener">
@@ -151,10 +144,10 @@
         <section id="main_page_contents" class="news_single_wapper">
             <h2 id="news_title_only"></h2>
             <div id="news_main_box">
-                <div id="news_main_box">
-                    <p id="single_date"></p>
-                    <h3 id="news_title"></h3>
-                    <div id="news_contents"></div>
+                <div class="news_main_content">
+                    <p id="single_date"><?php echo esc_html( get_the_date( 'Y.m.d' ) ); ?> UP</p>
+                    <h3 id="news_title"><?php the_title(); ?></h3>
+                    <div id="news_contents"><?php the_content(); ?></div>
                 </div>
                 <div class="pager_single_news">
                     <ul id="pagenavi">
